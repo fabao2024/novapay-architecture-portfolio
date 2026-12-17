@@ -1,3 +1,5 @@
+[Português (BR)](README.md) | [English (US)](README_EN.md)
+
 [README.md](https://github.com/user-attachments/files/36446359/README.md)
 
 # NovaPay — AWS Architecture Review & FinOps with AI Agents
