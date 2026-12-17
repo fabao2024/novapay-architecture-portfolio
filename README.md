@@ -1,4 +1,4 @@
-[Português (BR)](README.md) | [English (US)](README_EN.md)
+[Português (BR)](README.md) | [English (US)](README_EN..md)
 
 [README.md](https://github.com/user-attachments/files/36446359/README.md)
 
